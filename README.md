@@ -14,6 +14,16 @@ Can you get a 3× combo while the current keeps changing direction? Try three fr
 
 일시정지 또는 게임 종료 화면에서 바다 탐험대를 눌러 보세요. 세 바다에서 친구 셋을 만나고 별 아홉 개에 도전할 수 있어요.
 
+### Pearl Path · 진주길
+
+[Play the new puzzle](https://mjyoo2.github.io/bubble-reef/pearl/?lang=en) · [새 퍼즐 시작하기](https://mjyoo2.github.io/bubble-reef/pearl/?lang=ko)
+
+[![Pearl Path gameplay](pearl/preview.jpg)](https://mjyoo2.github.io/bubble-reef/pearl/)
+
+Swap the two glowing sea creatures to get started. Collect every pearl on the pink tiles and reach the score goal before your moves run out. Four in a row makes a line wave. Five or a T or L makes a cross. Save a charged tide to reach an awkward corner. There are 12 stages and 36 stars. Progress stays in the browser.
+
+빛나는 두 친구를 바꿔 첫 줄을 만들어 보세요. 분홍색 칸의 진주를 모두 모으고 목표 점수를 채우면 다음 탐험이 열려요. 네 마리를 맞추면 한 줄을, 다섯 마리나 T·L자를 만들면 십자로 지우는 파도가 생겨요. 남은 횟수를 쓰지 않는 해류는 구석의 진주를 노려 보세요.
+
 ### Bubble Reef · 버블리프
 
 Drop the first puffer straight down the middle. When two matching sea creatures touch, they grow into the next one. A single drop can set off a whole chain of merges. Can you grow a royal whale before the tank fills up?
@@ -26,4 +36,4 @@ Drop the first puffer straight down the middle. When two matching sea creatures 
 
 This free edition runs entirely in the browser. Open the downloaded `index.html` to play offline. Progress stays in the current browser if local storage is available. The game has no ads, purchases, accounts or analytics.
 
-Generative AI was used for the artwork, code and text. Font license notices for Fredoka, Nunito and Jua are included in the HTML file.
+Generative AI was used for the artwork, code and text. Font license notices for Fredoka, Nunito and Jua are included in the original HTML and the Pearl Path assets directory.

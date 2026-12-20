@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b739c">
+<title>Bubble Reef · Pearl Path</title>
+<meta name="description" content="Swap sea creatures, crack the shells and light up 12 stops on the Pearl Path. A free, offline ocean puzzle. 같은 친구 셋을 맞춰 진주길을 열어 보세요.">
+<meta property="og:title" content="Bubble Reef · Pearl Path">
+<meta property="og:image" content="https://mjyoo2.github.io/bubble-reef/pearl/preview.jpg">
+<meta property="og:description" content="12 little ocean puzzles. Can you bring every pearl home?">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="pearl.css">
+<script defer src="game.js"></script>
+<script defer src="levels.js"></script>
+<script defer src="play.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="map" viewBox="0 0 24 24"><path d="m2 5 6-3 8 3 6-3v17l-6 3-8-3-6 3zM8 2v17M16 5v17"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3z" fill="currentColor"/><path d="M16 8q4 4 0 8M19 4q7 8 0 16"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3z" fill="currentColor"/><path d="m16 9 6 6m0-6-6 6"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="5"/></symbol>
+<symbol id="lamp" viewBox="0 0 24 24"><path d="M9 17c0-4-4-3-4-9a7 7 0 0 1 14 0c0 6-4 5-4 9zM10 21h4M12 17v-6m-2-2 2 2 2-2"/></symbol>
+<symbol id="wave" viewBox="0 0 24 24"><path d="M2 17c8 0 5-13 15-13q4 0 5 4c-9-3-7 12 0 8M2 20q3 2 7 0t7 0 6 0"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.1 6.9 1-5 4.8 1.2 7-6.2-3.3L5.8 21 7 14 2 9.1l6.9-1Z" fill="currentColor" stroke="#fff5b2" stroke-width="1.5"/></symbol>
+<symbol id="clam" viewBox="0 0 48 48"><path d="M11 35C1 25-1 16 7 14Q8 6 16 7Q24-2 32 7Q40 6 41 14C49 16 47 25 37 35L31 42H17Z" fill="#fd95ad" stroke="#ffe8c6"/><path d="M8 15l13 20L16 8l8 24 8-24-5 27 13-20" stroke="#ffe2bd" stroke-width="3"/><ellipse cx="24" cy="33" rx="16" ry="7" fill="#c74387" stroke="#fff1bd"/><circle cx="24" cy="29" r="9" stroke="#fff" fill="#bdf4ff"/><circle cx="21" cy="26" r="3.5" stroke="none" fill="white"/></symbol>
+</defs></svg>
+<div id="scenery"></div><div id="foam" aria-hidden="true"></div>
+<main>
+ <header>
+  <div class="brand"><img src="assets/logo.webp" alt="Bubble Reef"><h1>Pearl Path</h1></div>
+  <nav><button id="mapKey"><svg><use href="#map"/></svg><span id="mapWord"></span></button><button id="lang"></button><button id="audioKey"></button><button id="pauseKey"><svg><use href="#pause"/></svg></button></nav>
+ </header>
+ <section id="mission" class="glass">
+  <div id="region"><span id="location"></span><strong id="level"></strong></div>
+  <div class="stats">
+    <div class="count"><span id="movesWord"></span><b id="moves"></b></div>
+    <div class="track"><span id="scoreWord"></span><strong><b id="score"></b><small id="goal"></small></strong><div class="meter"><i id="progress"></i></div></div>
+    <div class="count" id="collect"><svg><use href="#clam"/></svg><b id="left"></b></div>
+  </div>
+ </section>
+ <section id="oyster" aria-label="Pearl Path">
+  <div id="grid" role="group"></div>
+  <div id="popup" hidden></div>
+ </section>
+ <section id="guide"><img id="pal" src="assets/pal0.webp" alt=""><p id="tip" aria-live="polite"></p></section>
+ <footer>
+  <button id="hint"><svg><use href="#lamp"/></svg><span></span></button>
+  <button id="tide"><svg><use href="#wave"/></svg><span><b id="tideWord"></b><i id="cells"></i></span><strong id="charge"></strong></button>
+ </footer>
+</main>
+<dialog id="modal" aria-labelledby="title"><div id="inner"></div></dialog>
+</body></html>
