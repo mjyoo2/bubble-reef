@@ -231,7 +231,7 @@ dialog[open]{display:block;animation:pop .22s ease-out}
 
 #rushDemo{display:block;background:#26359380;border:1px solid #67defda8;color:#f0fdff;margin:14px auto 0;padding:10px 14px;border-radius:20px;text-decoration:none;line-height:1.25}
 #rushDemo:hover{background:#3059a5}
-</style>
+.trailsLink{display:block;padding:12px 6px;background:#0b447b;border:2px solid #76f8ed;color:#efffff;border-radius:24px;margin:16px 0 0;text-decoration:none;font-size:16px}.trailsLink:hover{background:#047e96}</style>
   
   
   <meta property="og:title" content="Bubble Reef · Ocean Merge Puzzle">
@@ -784,7 +784,12 @@ function show(which){
     }
   }
   if(!buttons.isConnected)area.append(buttons);
-  if(!popup.open)popup.showModal();
+  if(which==='finish'||which==='pause'){
+ const a=document.createElement('a');a.href='trails/?lang='+lang;a.id='exploreTrails';a.className='trailsLink';
+ a.textContent=lang==='ko'?'바다 탐험대 · 세 바다 체험':'Tidal Trails · Explore three seas';
+ a.addEventListener('click',save);area.append(a);
+ }
+if(!popup.open)popup.showModal();
   popup.scrollTop=0;
   buttons.firstChild?.focus({preventScroll:true});
 }

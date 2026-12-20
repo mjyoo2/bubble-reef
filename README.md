@@ -4,6 +4,16 @@
 
 ![Bubble Reef](banner.jpg)
 
+### Tidal Trails · 바다 탐험대
+
+[Explore three seas](https://mjyoo2.github.io/bubble-reef/trails/?lang=en) · [세 바다 체험하기](https://mjyoo2.github.io/bubble-reef/trails/?lang=ko)
+
+Try three free dives, unlock three companions and collect up to nine stars. Open Tidal Trails from the pause menu or the end of a game.
+
+일시정지 또는 게임 종료 화면에서 바다 탐험대를 눌러 보세요. 세 바다에서 친구 셋을 만나고 별 아홉 개에 도전할 수 있어요.
+
+### Bubble Reef · 버블리프
+
 Drop the first puffer straight down the middle. When two matching sea creatures touch, they grow into the next one. A single drop can set off a whole chain of merges. Can you grow a royal whale before the tank fills up?
 
 - **Free play** — Discover nine creatures at your own pace. Six merges recharge the tide, which stirs the tank.
