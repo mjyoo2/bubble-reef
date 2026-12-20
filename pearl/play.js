@@ -262,6 +262,12 @@ function finish(){
  panel(ok?(last?t('세 바다 완주!','All seas explored!'):t('탐험 성공!','Dive complete!')):t('아깝다!','So close!'),
   art()+rating(n)+'<strong>'+state.score.toLocaleString()+' / '+state.goal.toLocaleString()+'</strong><p>'+
   (ok?t('별 두 개는 ','Two stars at ')+Math.ceil(state.goal*1.25)+t('점, 세 개는 ',' · three at ')+Math.ceil(state.goal*1.6)+t('점이에요.','.'):(left?t('남은 진주 '+left+'개를 분홍색 칸에서 모아 보세요.','Collect the last '+left+' pearls on pink tiles.'):t('목표까지 '+(state.goal-state.score)+'점 남았어요.','You needed '+(state.goal-state.score)+' more points.')))+'</p>',actions,true);
+ if(ok&&!safeFile&&/^https?:$/.test(location.protocol)&&navigator.onLine){
+  const a=document.createElement('a');a.id='trenchChallenge';
+  a.textContent=t('다른 퍼즐 도전 · 17번 안에 3콤보 ↗','Try a new puzzle · 3× in 17 drops ↗');
+  a.href='https://mjyoo2.github.io/bubble-reef/trails/?lang='+(ko?'ko':'en')+'&dive=3';
+  a.target='_blank';a.rel='noopener noreferrer';$('inner').append(a);
+ }
 }
 modal.addEventListener('cancel',e=>{if(state.status!=='playing')e.preventDefault()});
 $('mapKey').onclick=trail;$('hint').onclick=hint;$('tide').onclick=ready;$('pauseKey').onclick=pause;

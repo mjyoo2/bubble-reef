@@ -80,6 +80,7 @@ footer button{height:calc(62 * var(--u));border-radius:calc(25 * var(--u))}
 dialog{width:min(410px,94vw);color:white;text-align:center;border:3px solid #b4ffff;border-radius:28px;padding:22px;max-height:94dvh;overflow:auto;box-shadow:0 8px 0 #123779,0 16px 40px #031b52a1;user-select:text}
 dialog::backdrop{background:#04205382;backdrop-filter:blur(6px)}
 #inner{display:grid;gap:14px}
+#trenchChallenge{display:block;padding:10px 0;color:#c7ffff;font-size:16px;line-height:1.35;text-underline-offset:4px}
 h2{font:700 30px/1.15 var(--face);text-shadow:0 3px #123c74}
 dialog p{font:700 16px/1.4 N,J}
 dialog small{font:700 14px/1.25 N,J;color:#ccffff}

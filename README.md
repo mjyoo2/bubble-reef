@@ -6,7 +6,9 @@
 
 ### Tidal Trails · 바다 탐험대
 
-[![A tide shifts a falling creature in the Midnight Trench](trails/gameplay.gif)](https://mjyoo2.github.io/bubble-reef/trails/?lang=en)
+[![A tide shifts a falling creature in the Midnight Trench](trails/gameplay.gif)](https://mjyoo2.github.io/bubble-reef/trails/?lang=en&dive=3)
+
+[Try the 17-drop challenge](https://mjyoo2.github.io/bubble-reef/trails/?lang=en&dive=3) · [17번 안에 3콤보 도전](https://mjyoo2.github.io/bubble-reef/trails/?lang=ko&dive=3)
 
 [Explore three seas](https://mjyoo2.github.io/bubble-reef/trails/?lang=en) · [세 바다 체험하기](https://mjyoo2.github.io/bubble-reef/trails/?lang=ko)
 
