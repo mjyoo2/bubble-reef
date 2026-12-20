@@ -6,9 +6,11 @@
 
 ### Tidal Trails · 바다 탐험대
 
+[![A tide shifts a falling creature in the Midnight Trench](trails/gameplay.gif)](https://mjyoo2.github.io/bubble-reef/trails/?lang=en)
+
 [Explore three seas](https://mjyoo2.github.io/bubble-reef/trails/?lang=en) · [세 바다 체험하기](https://mjyoo2.github.io/bubble-reef/trails/?lang=ko)
 
-Try three free dives, unlock three companions and collect up to nine stars. Open Tidal Trails from the pause menu or the end of a game.
+Can you get a 3× combo while the current keeps changing direction? Try three free dives, unlock three companions and collect up to nine stars. Open Tidal Trails from the pause menu or the end of a game.
 
 일시정지 또는 게임 종료 화면에서 바다 탐험대를 눌러 보세요. 세 바다에서 친구 셋을 만나고 별 아홉 개에 도전할 수 있어요.
 
